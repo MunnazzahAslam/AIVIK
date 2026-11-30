@@ -1774,3 +1774,22 @@ h6 {
 .ed-tools .sv-tool { font-size: 12.5px; }
 .ed-index .sv-brandnote { margin-top: 24px; }
 .ed-team .sv-rows { margin-top: 32px; }
+
+/* Services overview on laptops and large monitors.
+   Short laptop screens: size the headline by viewport height too, so the buttons,
+   trust row and the start of the services list fit on the first screen.
+   Very wide screens: let this page's column grow (every section together, so they
+   stay aligned) and keep the hero glow next to the content. */
+.ed-display { font-size: clamp(44px, min(6.8vw, 11vh), 100px); }
+.ed-hero { padding-top: clamp(120px, 17vh, 176px); padding-bottom: clamp(56px, 8vh, 88px); }
+.ed-hero .ed-hero-foot { margin-top: clamp(32px, 6vh, 64px); }
+.ed-hero .sv-trust { margin-top: clamp(32px, 6vh, 64px); }
+.ed-hero.sv-hero { background: radial-gradient(900px 520px at calc(50% + 360px) 30%, rgba(37, 99, 235, 0.17), transparent 70%), var(--section-dark); }
+@media (min-width: 1700px) {
+  .ed-page .max-w-6xl { max-width: 1360px; }
+  .ed-hero.sv-hero { background: radial-gradient(1100px 620px at calc(50% + 440px) 30%, rgba(37, 99, 235, 0.17), transparent 70%), var(--section-dark); }
+  .ed-display { font-size: clamp(44px, min(6.8vw, 11vh), 112px); }
+  .ed-lead { font-size: 20px; }
+  .ed-title { font-size: 44px; }
+  .ed-quote { font-size: 20px; }
+}

@@ -47,7 +47,7 @@ export default async function Footer() {
 
           {/* Column 2 — Services */}
           <div>
-            <p className="font-body text-xs text-on-dark-muted uppercase tracking-widest mb-5">
+            <p className="font-body font-bold text-xs text-on-dark-muted uppercase tracking-widest mb-5">
               {t("servicesHeading")}
             </p>
             <div className="flex flex-col gap-2.5">
@@ -65,7 +65,7 @@ export default async function Footer() {
 
           {/* Column 3 — Company */}
           <div>
-            <p className="font-body text-xs text-on-dark-muted uppercase tracking-widest mb-5">
+            <p className="font-body font-bold text-xs text-on-dark-muted uppercase tracking-widest mb-5">
               {t("companyHeading")}
             </p>
             <div className="flex flex-col gap-2.5">
@@ -96,7 +96,7 @@ export default async function Footer() {
 
           {/* Column 4 — Contact */}
           <div>
-            <p className="font-body text-xs text-on-dark-muted uppercase tracking-widest mb-5">
+            <p className="font-body font-bold text-xs text-on-dark-muted uppercase tracking-widest mb-5">
               {t("contactHeading")}
             </p>
             <div className="flex flex-col gap-2.5">
