@@ -103,11 +103,12 @@
     "others": "Weitere Leistungen",
     "cardLink": "Mehr zu dieser Leistung",
     "index": {
-      "metaTitle": "Leistungen",
+      "metaTitle": "Leistungen: Software, KI und Cloud",
       "metaDescription": "Was AIXIK macht: individuelle Softwareentwicklung, KI-Workflow-Automatisierung, Cloud-Infrastruktur, Datenanalyse und digitales Marketing.",
       "heading": "LEISTUNGEN",
       "intro": "Fünf Bereiche, ein Team. Jede Seite erklärt, was dazugehört und wie ein Projekt abläuft.",
-      "view": "Leistung ansehen"
+      "view": "Leistung ansehen",
+      "askMessage": "Ich möchte herausfinden, welche Ihrer Leistungen zu meinem Projekt passt."
     },
     "heroNote": "Sie sprechen direkt mit den Entwicklern, die Ihr Projekt umsetzen.",
     "before": "Heute",
