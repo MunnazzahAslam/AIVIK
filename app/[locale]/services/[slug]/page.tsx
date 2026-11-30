@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { setRequestLocale } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import Nav from "@/app/components/Nav";
 import Footer from "@/app/components/Footer";
@@ -19,9 +19,10 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const { locale, slug } = await params;
   const s = findService(locale, slug);
   if (!s) return {};
-  const t = await getTranslations({ locale, namespace: "ServicePages" });
   const url = siteUrl(locale, servicePath(locale, s));
-  const title = `${s.title[locale]} · ${t("titleSuffix")} · AIXIK`;
+  // The keyword-led heading, not the short menu name: it is what people search for.
+  // Soft hyphens only guide line breaks in the heading; keep them out of the title.
+  const title = `${s.heading[locale].replace(/\u00AD/g, "")} | AIXIK`;
   const description = s.meta.description[locale];
 
   return {

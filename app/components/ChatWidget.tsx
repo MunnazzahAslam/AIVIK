@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { track } from "@/lib/track";
 
 type Message = {
   role: "user" | "assistant";
@@ -192,7 +193,8 @@ export default function ChatWidget() {
     saveHeight(next);
   };
 
-  const openWidget = () => {
+  const openWidget = (trigger: "launcher" | "nudge" | "ask_button" = "launcher") => {
+    track("chat_open", { trigger });
     setOpen(true);
     setShowNudge(false);
   };
@@ -244,7 +246,7 @@ export default function ChatWidget() {
   sendRef.current = send;
   useEffect(() => {
     const onAsk = (e: Event) => {
-      openWidget();
+      openWidget("ask_button");
       const message = (e as CustomEvent<{ message?: string }>).detail?.message;
       if (message) sendRef.current(message);
     };
@@ -282,6 +284,7 @@ export default function ChatWidget() {
       if (!res.ok) throw new Error("chat lead api error");
 
       setNeedsContact(false);
+      track("generate_lead", { lead_source: "chat" });
       setMessages((prev) => [
         ...prev,
         { role: "assistant", content: t("leadConfirmed", { name: contact.name.trim().split(/\s+/)[0] }) },
@@ -321,7 +324,7 @@ export default function ChatWidget() {
           >
             ×
           </button>
-          <button type="button" onClick={openWidget} className="text-left w-full cursor-pointer">
+          <button type="button" onClick={() => openWidget("nudge")} className="text-left w-full cursor-pointer">
             {t("nudge")}
           </button>
         </div>
@@ -330,7 +333,7 @@ export default function ChatWidget() {
       {/* Toggle button */}
       <button
         type="button"
-        onClick={() => (open ? setOpen(false) : openWidget())}
+        onClick={() => (open ? setOpen(false) : openWidget("launcher"))}
         aria-label={open ? t("close") : t("open")}
         aria-expanded={open}
         className="fixed bottom-6 right-6 z-[60] w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-transform duration-200 hover:scale-105 cursor-pointer"

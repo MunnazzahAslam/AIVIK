@@ -15,7 +15,10 @@ export type Service = {
   /** "software" and "ai" are also what a use case names as its service. */
   id: keyof typeof SERVICE_SLUGS;
   slug: Localised;
+  /** The short name, used in menus, cards and links. */
   title: Localised;
+  /** The page's main heading and browser title: the phrase people search for. */
+  heading: Localised;
   /** One line under the title. */
   tagline: Localised;
   intro: Localised;
@@ -36,6 +39,7 @@ export const SERVICES: Service[] = [
     id: "software",
     slug: SERVICE_SLUGS.software,
     title: { en: "Custom Software Development", de: "Individuelle Softwareentwicklung" },
+    heading: { en: "Custom Software Development for Businesses", de: "Individuelle Software\u00ADentwicklung für Unternehmen" },
     tagline: {
       en: "Web and mobile applications built around how your business works.",
       de: "Web- und Mobilanwendungen, die zu den Abläufen Ihres Unternehmens passen.",
@@ -139,6 +143,7 @@ export const SERVICES: Service[] = [
     id: "ai",
     slug: SERVICE_SLUGS.ai,
     title: { en: "AI Workflow Automation", de: "KI-Workflow-Automatisierung" },
+    heading: { en: "AI Workflow Automation for Businesses", de: "KI-Automatisierung für Unternehmen" },
     tagline: {
       en: "Assistants and agents that take over routine work and know when to hand it to a person.",
       de: "Assistenten und Agenten, die Routinearbeit übernehmen und wissen, wann ein Mensch übernehmen sollte.",
@@ -243,6 +248,7 @@ export const SERVICES: Service[] = [
     id: "cloud",
     slug: SERVICE_SLUGS.cloud,
     title: { en: "Cloud Infrastructure", de: "Cloud-Infrastruktur" },
+    heading: { en: "Cloud Infrastructure for Businesses", de: "Cloud-Infrastruktur für Unternehmen" },
     tagline: {
       en: "Hosting, databases and security that keep your software available as it grows.",
       de: "Hosting, Datenbanken und Sicherheit, die Ihre Software auch im Wachstum verfügbar halten.",
@@ -346,6 +352,7 @@ export const SERVICES: Service[] = [
     id: "data",
     slug: SERVICE_SLUGS.data,
     title: { en: "Data Analysis", de: "Datenanalyse" },
+    heading: { en: "Data Analysis and Business Intelligence", de: "Datenanalyse und Business Intelligence" },
     tagline: {
       en: "From scattered data to reports and forecasts your team can act on.",
       de: "Von verstreuten Daten zu Berichten und Prognosen, mit denen Ihr Team arbeiten kann.",
@@ -450,6 +457,7 @@ export const SERVICES: Service[] = [
     id: "marketing",
     slug: SERVICE_SLUGS.marketing,
     title: { en: "Digital Marketing", de: "Digitales Marketing" },
+    heading: { en: "Digital Marketing for Businesses", de: "Online-Marketing für Unternehmen" },
     tagline: {
       en: "Search, ads and content that bring the right people to you, measured properly.",
       de: "Suche, Anzeigen und Inhalte, die die richtigen Menschen zu Ihnen bringen – sauber gemessen.",

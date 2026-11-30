@@ -87,9 +87,19 @@
     "articles": "Aus dem Blog",
     "ctaHeading": "Haben Sie ein Projekt im Sinn?",
     "ctaText": "Sagen Sie uns, was Sie brauchen, und wir sagen Ihnen ehrlich, wie wir es angehen würden.",
-    "ctaContact": "Angebot anfragen",
+    "ctaContact": "Projekt unverbindlich besprechen",
     "ctaAsk": "KI-Assistenten fragen",
     "ctaAskMessage": "Ich möchte mehr über {service} erfahren.",
+    "ctaBook": "Termin buchen",
+    "midHeading": "Klingt nach Ihrem Vorhaben?",
+    "midText": "Erzählen Sie uns von Ihrem Projekt – unverbindlich, und Sie sprechen direkt mit den Entwicklern, die es umsetzen würden.",
+    "trustLabel": "Warum mit uns",
+    "trust": [
+      "Quellcode gehört Ihnen ab Tag eins",
+      "DSGVO-konform geplant",
+      "Direkter Draht zu den Entwicklern",
+      "Wir bleiben nach dem Launch"
+    ],
     "others": "Weitere Leistungen",
     "cardLink": "Mehr zu dieser Leistung",
     "index": {
@@ -98,7 +108,20 @@
       "heading": "LEISTUNGEN",
       "intro": "Fünf Bereiche, ein Team. Jede Seite erklärt, was dazugehört und wie ein Projekt abläuft.",
       "view": "Leistung ansehen"
-    }
+    },
+    "heroNote": "Sie sprechen direkt mit den Entwicklern, die Ihr Projekt umsetzen.",
+    "before": "Heute",
+    "builtText": "Konzept-Builds, die zeigen, wie solche Systeme in der Praxis funktionieren.",
+    "brandsNote": "Die Logos zeigen Werkzeuge, an die wir anbinden oder mit denen wir entwickeln. Sie gehören ihren Inhabern und bedeuten keine Partnerschaft.",
+    "step": "Schritt {n}",
+    "faqText": "Ihre Frage ist nicht dabei? Unser KI-Assistent antwortet sofort, oder Sie schreiben uns direkt.",
+    "ctaPoints": [
+      "Unverbindliches Erstgespräch",
+      "Direkt mit den Entwicklern",
+      "Ehrliche Einschätzung, auch wenn die Antwort Nein ist"
+    ],
+    "example": "Beispiel",
+    "faqHeading": "Häufige Fragen"
   },
   "UseCases": {
     "navLabel": "Anwendungsfälle",

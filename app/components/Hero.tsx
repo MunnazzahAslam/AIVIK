@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { scrambleFrame } from "@/lib/scrambleText";
+import { track } from "@/lib/track";
 import SectionCurve, { CURVE_HEIGHT } from "./SectionCurve";
 
 // Three.js is heavy and purely decorative (aria-hidden) — code-split it out
@@ -101,6 +102,7 @@ export default function Hero() {
   }, []);
 
   const scrollToContact = () => {
+    track("cta_click", { cta_type: "quote", cta_location: "home_hero" });
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
   };
 

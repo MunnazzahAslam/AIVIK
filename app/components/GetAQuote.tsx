@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import FadeIn from "./FadeIn";
+import { track } from "@/lib/track";
 
 // reCAPTCHA v3 placeholder:
 // 1. npm install react-google-recaptcha-v3
@@ -182,6 +183,7 @@ export default function GetAQuote() {
       if (!res.ok) throw new Error("API error");
 
       setStatus("success");
+      track("generate_lead", { lead_source: "quote_form", services: form.services });
     } catch {
       setStatus("error");
     }
