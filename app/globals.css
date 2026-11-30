@@ -1715,3 +1715,62 @@ h6 {
   .sv-vis-pipestep span:last-child { grid-column: 3; text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { .sv-faq summary svg { transition: none; } }
+
+/* ==========================================================================
+   Services overview (app/[locale]/services/page.tsx): editorial, type-led.
+   No cards, glows or icon tiles here: large type, thin rules, plain lists.
+   ========================================================================== */
+.ed-page { background: var(--section-dark); color: var(--section-dark-text); }
+.ed-display { font-family: var(--font-space-grotesk), sans-serif; font-weight: 700; font-size: clamp(46px, 8.4vw, 116px); line-height: 0.94; letter-spacing: -0.045em; color: #fff; max-width: 13ch; text-wrap: balance; }
+.ed-h2 { font-family: var(--font-space-grotesk), sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.08; letter-spacing: -0.03em; color: #fff; max-width: 26ch; text-wrap: balance; }
+.ed-lead { font-size: 19px; line-height: 1.6; color: var(--section-dark-muted); max-width: 50ch; }
+.ed-small { font-size: 15px; line-height: 1.6; color: var(--section-dark-muted); max-width: 40ch; }
+
+.ed-hero { padding: 176px 0 104px; }
+.ed-hero-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 48px; margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--section-dark-border); }
+.ed-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.ed-index { padding: 40px 0 128px; }
+.ed-list { list-style: none; margin-top: 56px; border-top: 1px solid var(--section-dark-border); }
+.ed-row { display: grid; grid-template-columns: 64px minmax(0, 1.05fr) minmax(0, 1fr) 36px; gap: 32px; align-items: start; padding: 40px 0; border-bottom: 1px solid var(--section-dark-border); color: inherit; }
+.ed-num { padding-top: 12px; font-family: var(--font-space-grotesk), sans-serif; font-weight: 500; font-size: 17px; color: #4B5F80; font-variant-numeric: tabular-nums; }
+.ed-title { display: block; font-family: var(--font-space-grotesk), sans-serif; font-weight: 600; font-size: clamp(26px, 3vw, 40px); line-height: 1.08; letter-spacing: -0.025em; color: #fff;
+  text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; text-underline-offset: 7px; transition: text-decoration-color 0.2s; }
+.ed-role { display: block; margin-top: 12px; font-size: 16px; color: var(--section-dark-muted); }
+.ed-quote { display: block; font-size: 19px; line-height: 1.5; color: #E2E8F0; }
+.ed-step { display: block; margin-top: 16px; font-size: 14.5px; line-height: 1.5; color: var(--section-dark-muted); }
+.ed-step b { color: #fff; font-weight: 600; }
+.ed-go { margin-top: 8px; color: #4B5F80; transition: transform 0.2s, color 0.2s; }
+.ed-row:hover .ed-title, .ed-row:focus-visible .ed-title { text-decoration-color: #2563EB; }
+.ed-row:hover .ed-go, .ed-row:focus-visible .ed-go { color: #2563EB; transform: translate(4px, -4px); }
+.ed-row:focus-visible { outline: 2px solid #3b82f6; outline-offset: 6px; }
+
+.ed-team { background: #FFFFFF; color: #050B14; padding: 128px 0; }
+.ed-team-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; align-items: start; }
+.ed-statement { font-family: var(--font-space-grotesk), sans-serif; font-weight: 700; font-size: clamp(40px, 5.6vw, 76px); line-height: 0.98; letter-spacing: -0.04em; color: #050B14; max-width: 10ch; }
+.ed-lead-dark { color: #4A5A72; }
+
+.ed-work { padding: 128px 0; }
+.ed-work-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; }
+
+
+
+@media (min-width: 901px) { .ed-cases { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) {
+  .ed-hero { padding: 128px 0 72px; }
+  .ed-hero-foot { grid-template-columns: 1fr; gap: 28px; margin-top: 40px; }
+  .ed-index, .ed-work, .ed-team { padding: 80px 0; }
+  .ed-row { position: relative; grid-template-columns: 1fr; gap: 14px; padding: 32px 40px 32px 0; }
+  .ed-num { padding-top: 0; }
+  .ed-go { position: absolute; right: 0; top: 30px; margin: 0; }
+  .ed-team-grid { grid-template-columns: 1fr; gap: 40px; }
+  .ed-work-head { flex-direction: column; align-items: start; gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .ed-go, .ed-title { transition: none; } }
+.ed-hero { padding-bottom: 88px; }
+.ed-hero .sv-trust { margin-top: 64px; }
+.ed-name .sv-tile { margin-bottom: 18px; }
+.ed-tools { margin-top: 18px; }
+.ed-tools .sv-tool { font-size: 12.5px; }
+.ed-index .sv-brandnote { margin-top: 24px; }
+.ed-team .sv-rows { margin-top: 32px; }

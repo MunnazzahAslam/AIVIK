@@ -103,11 +103,12 @@
     "others": "Other services",
     "cardLink": "More about this service",
     "index": {
-      "metaTitle": "Services",
+      "metaTitle": "Software, AI and Cloud Services",
       "metaDescription": "What AIXIK does: custom software development, AI workflow automation, cloud infrastructure, data analysis and digital marketing.",
       "heading": "SERVICES",
       "intro": "Five areas, one team. Each page explains what's included and how a project runs.",
-      "view": "View service"
+      "view": "View service",
+      "askMessage": "I want to find out which of your services fits my project."
     },
     "heroNote": "You talk directly to the engineers who'd build it.",
     "before": "Today",
