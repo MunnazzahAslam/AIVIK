@@ -87,9 +87,19 @@
     "articles": "From the blog",
     "ctaHeading": "Have a project in mind?",
     "ctaText": "Tell us what you need and we'll say honestly how we'd approach it.",
-    "ctaContact": "Get a quote",
+    "ctaContact": "Discuss your project",
     "ctaAsk": "Ask the AI assistant",
     "ctaAskMessage": "I'd like to know more about {service}.",
+    "ctaBook": "Book a call",
+    "midHeading": "Sounds like what you need?",
+    "midText": "Tell us about your project. No commitment, and you talk to the engineers who'd build it.",
+    "trustLabel": "Why work with us",
+    "trust": [
+      "You own the code from day one",
+      "GDPR-compliant by design",
+      "Direct line to the engineers",
+      "We stay after launch"
+    ],
     "others": "Other services",
     "cardLink": "More about this service",
     "index": {
@@ -98,7 +108,20 @@
       "heading": "SERVICES",
       "intro": "Five areas, one team. Each page explains what's included and how a project runs.",
       "view": "View service"
-    }
+    },
+    "heroNote": "You talk directly to the engineers who'd build it.",
+    "before": "Today",
+    "builtText": "Concept builds that show how systems like this work in practice.",
+    "brandsNote": "Logos show tools we connect to or build with. They belong to their owners and don't imply a partnership.",
+    "step": "Step {n}",
+    "faqText": "Your question isn't here? Our AI assistant answers right away, or write to us directly.",
+    "ctaPoints": [
+      "Free, no-commitment first call",
+      "Directly with the engineers",
+      "An honest assessment, even if the answer is no"
+    ],
+    "example": "Example",
+    "faqHeading": "Common questions"
   },
   "UseCases": {
     "navLabel": "Use cases",

@@ -3,6 +3,7 @@ import type { Locale } from "@/i18n/routing";
 import { USE_CASES_BASE } from "@/data/use-cases";
 import { SERVICES, servicePath } from "@/data/services";
 import AIXIKLogo from "./AIXIKLogo";
+import { TrackedAnchor } from "./TrackedLink";
 import { CookieSettingsButton } from "./CookieConsent";
 import { Link } from "@/i18n/navigation";
 
@@ -105,14 +106,9 @@ export default async function Footer() {
               >
                 info@aixik.eu
               </a>
-              <a
-                href={CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-body text-sm link-on-dark"
-              >
+              <TrackedAnchor href={CALENDLY_URL} className="font-body text-sm link-on-dark" ctaType="booking" location="footer">
                 {t("bookCall")}
-              </a>
+              </TrackedAnchor>
               <a
                 href="https://linkedin.com/company/aixik"
                 target="_blank"

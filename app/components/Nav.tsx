@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/routing";
 import { USE_CASES_BASE } from "@/data/use-cases";
 import { SERVICES_BASE, pathInLocale } from "@/data/service-paths";
 import AIXIKLogo from "./AIXIKLogo";
+import { track } from "@/lib/track";
 
 type NavTheme = "hero-dark" | "dark" | "light";
 
@@ -73,6 +74,7 @@ export default function Nav() {
       : "var(--nav-border-on-light)";
 
   const scrollToContact = () => {
+    track("cta_click", { cta_type: "quote", cta_location: "nav" });
     const contact = document.getElementById("contact");
     // Only the home page has the contact form; from any other page, go there.
     if (contact) contact.scrollIntoView({ behavior: "smooth" });
